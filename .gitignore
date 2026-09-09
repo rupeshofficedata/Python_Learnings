@@ -5,5 +5,5 @@
 !.gitignore
 
 # 3. Allow the specific folder you want to upload
-!/Day1/
+!/Day*/
 !readme.md
